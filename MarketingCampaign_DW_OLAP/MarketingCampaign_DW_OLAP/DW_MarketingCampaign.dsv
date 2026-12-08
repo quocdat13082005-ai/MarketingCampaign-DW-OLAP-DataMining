@@ -1,0 +1,281 @@
+<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="cf074f59-f3ea-4ae2-8339-82f54f23da1d" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DW_MarketingCampaign</ID>
+  <Name>DW_MarketingCampaign</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <DataSourceID>DW_MarketingCampaign</DataSourceID>
+  <Schema>
+    <xs:schema id="DW_MarketingCampaign" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DW_MarketingCampaign" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="ef1c9397-f7fd-4bb4-828f-8c5ecc245a7e">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="dbo_Dim_Date" msprop:design-time-name="243dfd85-1939-4121-a2f4-51667f9b1fac" msprop:FriendlyName="Dim_Date" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Date" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DateKey" msprop:design-time-name="2ec86205-51c6-49de-acb1-e6233981f682" msprop:DbColumnName="DateKey" msprop:FriendlyName="DateKey" type="xs:int" />
+                <xs:element name="FullDate" msprop:design-time-name="daad6f1e-01f3-41a8-b5b3-d5795f41eb6b" msprop:DbColumnName="FullDate" msprop:FriendlyName="FullDate" type="xs:dateTime" />
+                <xs:element name="DayOfMonth" msprop:design-time-name="59047b02-4224-43a4-b60c-222a937602eb" msprop:DbColumnName="DayOfMonth" msprop:FriendlyName="DayOfMonth" type="xs:unsignedByte" />
+                <xs:element name="MonthNumber" msprop:design-time-name="842f86ec-d7b7-4769-9b89-945653ae019d" msprop:DbColumnName="MonthNumber" msprop:FriendlyName="MonthNumber" type="xs:unsignedByte" />
+                <xs:element name="MonthName" msprop:design-time-name="ac3260a5-c46a-40c2-9978-0b108d0c2691" msprop:DbColumnName="MonthName" msprop:FriendlyName="MonthName">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="20" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="QuarterNumber" msprop:design-time-name="d5a70507-c080-4e58-b9bd-bf267b1b1753" msprop:DbColumnName="QuarterNumber" msprop:FriendlyName="QuarterNumber" type="xs:unsignedByte" />
+                <xs:element name="QuarterName" msprop:design-time-name="af34b007-53ee-48ce-ad86-9ab147415a58" msprop:DbColumnName="QuarterName" msprop:FriendlyName="QuarterName">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="10" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="YearNumber" msprop:design-time-name="4b72991c-49c9-4386-ab3e-82d78c6db656" msprop:DbColumnName="YearNumber" msprop:FriendlyName="YearNumber" type="xs:short" />
+                <xs:element name="DayOfWeekName" msprop:design-time-name="f870bf4d-d263-4074-8fe6-a342bac2889b" msprop:DbColumnName="DayOfWeekName" msprop:FriendlyName="DayOfWeekName">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="20" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="IsWeekend" msprop:design-time-name="e677972c-39d2-46a1-b925-4b8883a6a2b3" msprop:DbColumnName="IsWeekend" msprop:FriendlyName="IsWeekend" type="xs:boolean" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Dim_Customer" msprop:design-time-name="e4ed3a4e-e162-48d2-bdaa-534bdd4cf398" msprop:FriendlyName="Dim_Customer" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Customer" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CustomerKey" msprop:design-time-name="87040ebb-4991-44e6-8077-a3072fbf5cf5" msprop:DbColumnName="CustomerKey" msprop:FriendlyName="CustomerKey" type="xs:int" />
+                <xs:element name="CustomerID" msprop:design-time-name="3ce145e4-90e0-4d05-8c48-c20440df0467" msprop:DbColumnName="CustomerID" msprop:FriendlyName="CustomerID" type="xs:int" />
+                <xs:element name="YearBirth" msprop:design-time-name="b5917c71-b932-41a7-89de-af0de3fcad7f" msprop:DbColumnName="YearBirth" msprop:FriendlyName="YearBirth" type="xs:short" />
+                <xs:element name="Age" msprop:design-time-name="03d7a248-f85c-40b9-ad13-0fe6029363c3" msprop:DbColumnName="Age" msprop:FriendlyName="Age" type="xs:short" />
+                <xs:element name="AgeGroup" msprop:design-time-name="da24e8c7-7f60-4bef-b921-a5d16397b7ad" msprop:DbColumnName="AgeGroup" msprop:FriendlyName="AgeGroup">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="20" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="Education" msprop:design-time-name="d59d5339-221b-48ea-86d6-975eb7c33c30" msprop:DbColumnName="Education" msprop:FriendlyName="Education">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="EducationGroup" msprop:design-time-name="d9505675-4ce7-4ee0-a28c-591623b012fb" msprop:DbColumnName="EducationGroup" msprop:FriendlyName="EducationGroup">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="MaritalStatusRaw" msprop:design-time-name="80eb7e91-5d28-4727-a8f9-a726ad0f139b" msprop:DbColumnName="MaritalStatusRaw" msprop:FriendlyName="MaritalStatusRaw">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="MaritalGroup" msprop:design-time-name="cf6e5486-6360-42db-bd8c-457b83ea451e" msprop:DbColumnName="MaritalGroup" msprop:FriendlyName="MaritalGroup">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="20" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="Income" msprop:design-time-name="4ad51e4d-632c-4263-9bbb-833285fe81ee" msprop:DbColumnName="Income" msprop:FriendlyName="Income" type="xs:decimal" />
+                <xs:element name="IncomeGroup" msprop:design-time-name="8f0ab38b-e3a7-408e-b660-4bb078830421" msprop:DbColumnName="IncomeGroup" msprop:FriendlyName="IncomeGroup">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="20" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="Kidhome" msprop:design-time-name="be104d0a-8e22-4c5e-80a0-ff285711157e" msprop:DbColumnName="Kidhome" msprop:FriendlyName="Kidhome" type="xs:unsignedByte" />
+                <xs:element name="Teenhome" msprop:design-time-name="63a1fde1-14c8-49d2-9396-192f4367e4ec" msprop:DbColumnName="Teenhome" msprop:FriendlyName="Teenhome" type="xs:unsignedByte" />
+                <xs:element name="TotalChildren" msprop:design-time-name="6e183ecc-7c32-43d1-a4d3-408ed350bc7b" msprop:DbColumnName="TotalChildren" msprop:FriendlyName="TotalChildren" type="xs:unsignedByte" />
+                <xs:element name="HasChildren" msprop:design-time-name="3bc8eeee-1b47-45d5-a465-b054c99fa9b1" msprop:DbColumnName="HasChildren" msprop:FriendlyName="HasChildren" type="xs:boolean" />
+                <xs:element name="CustomerTenureDays" msprop:design-time-name="306926f0-55a7-4f8c-b9e2-a9ca65c48059" msprop:DbColumnName="CustomerTenureDays" msprop:FriendlyName="CustomerTenureDays" type="xs:int" />
+                <xs:element name="Recency" msprop:design-time-name="babee1fe-b133-4d0b-9b87-a172b7d950c2" msprop:DbColumnName="Recency" msprop:FriendlyName="Recency" type="xs:short" />
+                <xs:element name="RecencyGroup" msprop:design-time-name="68238b09-0ee7-4fa5-993b-b504516e922e" msprop:DbColumnName="RecencyGroup" msprop:FriendlyName="RecencyGroup">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="20" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="NumWebVisitsMonth" msprop:design-time-name="4f9526d7-189f-43d5-8b45-68d4102cb199" msprop:DbColumnName="NumWebVisitsMonth" msprop:FriendlyName="NumWebVisitsMonth" type="xs:unsignedByte" />
+                <xs:element name="Complain" msprop:design-time-name="655aa5bb-b985-4806-9b01-77aadb9158f1" msprop:DbColumnName="Complain" msprop:FriendlyName="Complain" type="xs:boolean" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Dim_Product_Category" msprop:design-time-name="b916816f-01f0-46b4-923f-f26a9c734eab" msprop:FriendlyName="Dim_Product_Category" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Product_Category" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ProductKey" msprop:design-time-name="f87a9719-2d67-4113-aae2-7c560400650f" msprop:DbColumnName="ProductKey" msprop:FriendlyName="ProductKey" type="xs:int" />
+                <xs:element name="CategoryCode" msprop:design-time-name="0295fe71-906e-4eeb-acf4-531c235855f1" msprop:DbColumnName="CategoryCode" msprop:FriendlyName="CategoryCode">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="CategoryName" msprop:design-time-name="cccd99f6-76aa-4a58-9945-8898227c88f0" msprop:DbColumnName="CategoryName" msprop:FriendlyName="CategoryName">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="50" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="ProductGroup" msprop:design-time-name="2935c6e7-4f87-4d0b-b72b-84755d8f1920" msprop:DbColumnName="ProductGroup" msprop:FriendlyName="ProductGroup">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="50" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Dim_Channel" msprop:design-time-name="60f8ce05-6121-4fcd-8e5e-c34b013cbf49" msprop:FriendlyName="Dim_Channel" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Channel" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ChannelKey" msprop:design-time-name="3870fb29-5f87-472b-9b28-efbac6791ed4" msprop:DbColumnName="ChannelKey" msprop:FriendlyName="ChannelKey" type="xs:int" />
+                <xs:element name="ChannelCode" msprop:design-time-name="64e164ea-aafa-4752-9e8b-fe387f4053c8" msprop:DbColumnName="ChannelCode" msprop:FriendlyName="ChannelCode">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="ChannelName" msprop:design-time-name="b18279aa-c2c8-43df-9e5d-8a1a9b8e4711" msprop:DbColumnName="ChannelName" msprop:FriendlyName="ChannelName">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="50" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="ChannelType" msprop:design-time-name="3db5775b-cbad-4ad2-9ab9-c99ae5e17864" msprop:DbColumnName="ChannelType" msprop:FriendlyName="ChannelType">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Dim_Campaign" msprop:design-time-name="765a149d-08df-497d-9f2c-c8fbbf9d5e1a" msprop:FriendlyName="Dim_Campaign" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Campaign" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CampaignKey" msprop:design-time-name="1ee73983-fefb-4a2e-a1f2-2f9a03a06821" msprop:DbColumnName="CampaignKey" msprop:FriendlyName="CampaignKey" type="xs:int" />
+                <xs:element name="CampaignCode" msprop:design-time-name="8842a553-97a7-44df-bc80-9b3daafab4a4" msprop:DbColumnName="CampaignCode" msprop:FriendlyName="CampaignCode">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="30" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="CampaignName" msprop:design-time-name="34bc65f9-0e64-4ecc-9b8e-87751676812f" msprop:DbColumnName="CampaignName" msprop:FriendlyName="CampaignName">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:maxLength value="60" />
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="CampaignOrder" msprop:design-time-name="cf165fe0-61f2-4bce-855f-a0700b433f63" msprop:DbColumnName="CampaignOrder" msprop:FriendlyName="CampaignOrder" type="xs:unsignedByte" />
+                <xs:element name="CostPerContact" msprop:design-time-name="41ccaec9-89a0-48e2-9f4d-2dc73dbb1c80" msprop:DbColumnName="CostPerContact" msprop:FriendlyName="CostPerContact" type="xs:decimal" />
+                <xs:element name="RevenuePerAccept" msprop:design-time-name="9b7d5cd9-f16f-4000-a183-47ea3c79b7e6" msprop:DbColumnName="RevenuePerAccept" msprop:FriendlyName="RevenuePerAccept" type="xs:decimal" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Fact_Customer_Spending" msprop:design-time-name="d55557e8-7a4b-46da-9463-94b486b0ba61" msprop:FriendlyName="Fact_Customer_Spending" msprop:DbSchemaName="dbo" msprop:DbTableName="Fact_Customer_Spending" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SpendingFactKey" msprop:design-time-name="478317f2-2054-42a7-b5a9-c0fac2ca909a" msprop:DbColumnName="SpendingFactKey" msprop:FriendlyName="SpendingFactKey" type="xs:int" />
+                <xs:element name="CustomerKey" msprop:design-time-name="1850c5f0-e94f-473a-9423-f1319246fdbd" msprop:DbColumnName="CustomerKey" msprop:FriendlyName="CustomerKey" type="xs:int" />
+                <xs:element name="EnrollDateKey" msprop:design-time-name="c8462500-01a1-46c2-9ea1-2a72fa583912" msprop:DbColumnName="EnrollDateKey" msprop:FriendlyName="EnrollDateKey" type="xs:int" />
+                <xs:element name="ProductKey" msprop:design-time-name="108a0bf6-e5bb-42a4-b341-ae8094f429bb" msprop:DbColumnName="ProductKey" msprop:FriendlyName="ProductKey" type="xs:int" />
+                <xs:element name="AmountSpent" msprop:design-time-name="e4aaf2d5-37c2-4abd-97be-fbc404268991" msprop:DbColumnName="AmountSpent" msprop:FriendlyName="AmountSpent" type="xs:decimal" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Fact_Channel_Activity" msprop:design-time-name="3e3803c8-a21d-4a32-82be-b93bad9bcd8f" msprop:FriendlyName="Fact_Channel_Activity" msprop:DbSchemaName="dbo" msprop:DbTableName="Fact_Channel_Activity" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ChannelFactKey" msprop:design-time-name="5a2b86f3-2462-46b5-87e6-9cf08d77b706" msprop:DbColumnName="ChannelFactKey" msprop:FriendlyName="ChannelFactKey" type="xs:int" />
+                <xs:element name="CustomerKey" msprop:design-time-name="aef028e8-cd47-4b3a-877f-3fef9078d232" msprop:DbColumnName="CustomerKey" msprop:FriendlyName="CustomerKey" type="xs:int" />
+                <xs:element name="EnrollDateKey" msprop:design-time-name="b6f99a58-d250-4e28-a9c2-ae0bb92104e6" msprop:DbColumnName="EnrollDateKey" msprop:FriendlyName="EnrollDateKey" type="xs:int" />
+                <xs:element name="ChannelKey" msprop:design-time-name="8039ebd0-807f-4cf0-81cc-e584f4871914" msprop:DbColumnName="ChannelKey" msprop:FriendlyName="ChannelKey" type="xs:int" />
+                <xs:element name="PurchaseCount" msprop:design-time-name="3092d2a8-ee66-4cfa-8562-cdf11abb2c4c" msprop:DbColumnName="PurchaseCount" msprop:FriendlyName="PurchaseCount" type="xs:int" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="dbo_Fact_Campaign_Response" msprop:design-time-name="1fd5c6da-d46e-42c9-ad20-b8916d87f068" msprop:FriendlyName="Fact_Campaign_Response" msprop:DbSchemaName="dbo" msprop:DbTableName="Fact_Campaign_Response" msprop:TableType="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CampaignFactKey" msprop:design-time-name="a91c74a8-4ba5-454f-9035-31462dbc83b9" msprop:DbColumnName="CampaignFactKey" msprop:FriendlyName="CampaignFactKey" type="xs:int" />
+                <xs:element name="CustomerKey" msprop:design-time-name="c7244dab-af9e-446d-a625-79815978516b" msprop:DbColumnName="CustomerKey" msprop:FriendlyName="CustomerKey" type="xs:int" />
+                <xs:element name="EnrollDateKey" msprop:design-time-name="8c6dca36-9ade-4d10-b073-30f59b8977eb" msprop:DbColumnName="EnrollDateKey" msprop:FriendlyName="EnrollDateKey" type="xs:int" />
+                <xs:element name="CampaignKey" msprop:design-time-name="91055bcf-82ff-433b-aacf-ff1174a25f27" msprop:DbColumnName="CampaignKey" msprop:FriendlyName="CampaignKey" type="xs:int" />
+                <xs:element name="AcceptedFlag" msprop:design-time-name="414e18ec-cae2-4bc6-8e60-799874b2dac2" msprop:DbColumnName="AcceptedFlag" msprop:FriendlyName="AcceptedFlag" type="xs:unsignedByte" />
+                <xs:element name="ContactCost" msprop:design-time-name="242a344c-1996-4bb6-a7ad-936f612efb4c" msprop:DbColumnName="ContactCost" msprop:FriendlyName="ContactCost" type="xs:decimal" />
+                <xs:element name="ExpectedRevenue" msprop:design-time-name="608b6f1a-acce-44f7-8a89-1a9e9a59486b" msprop:DbColumnName="ExpectedRevenue" msprop:FriendlyName="ExpectedRevenue" type="xs:decimal" />
+                <xs:element name="NetProfit" msprop:design-time-name="1fe7a1a3-6b50-4512-980e-836043f227ae" msprop:DbColumnName="NetProfit" msprop:FriendlyName="NetProfit" type="xs:decimal" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="PK_Dim_Date" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Date" />
+          <xs:field xpath="DateKey" />
+        </xs:unique>
+        <xs:unique name="PK_Dim_Customer" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Customer" />
+          <xs:field xpath="CustomerKey" />
+        </xs:unique>
+        <xs:unique name="PK_Dim_Product_Category" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Product_Category" />
+          <xs:field xpath="ProductKey" />
+        </xs:unique>
+        <xs:unique name="PK_Dim_Channel" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Channel" />
+          <xs:field xpath="ChannelKey" />
+        </xs:unique>
+        <xs:unique name="PK_Dim_Campaign" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Campaign" />
+          <xs:field xpath="CampaignKey" />
+        </xs:unique>
+        <xs:unique name="PK_Fact_Customer_Spending" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_Customer_Spending" />
+          <xs:field xpath="SpendingFactKey" />
+        </xs:unique>
+        <xs:unique name="PK_Fact_Channel_Activity" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_Channel_Activity" />
+          <xs:field xpath="ChannelFactKey" />
+        </xs:unique>
+        <xs:unique name="PK_Fact_Campaign_Response" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_Campaign_Response" />
+          <xs:field xpath="CampaignFactKey" />
+        </xs:unique>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="FK_FactSpending_Customer" msdata:parent="dbo_Dim_Customer" msdata:child="dbo_Fact_Customer_Spending" msdata:parentkey="CustomerKey" msdata:childkey="CustomerKey" />
+          <msdata:Relationship name="FK_FactSpending_Date" msdata:parent="dbo_Dim_Date" msdata:child="dbo_Fact_Customer_Spending" msdata:parentkey="DateKey" msdata:childkey="EnrollDateKey" />
+          <msdata:Relationship name="FK_FactSpending_Product" msdata:parent="dbo_Dim_Product_Category" msdata:child="dbo_Fact_Customer_Spending" msdata:parentkey="ProductKey" msdata:childkey="ProductKey" />
+          <msdata:Relationship name="FK_FactChannel_Customer" msdata:parent="dbo_Dim_Customer" msdata:child="dbo_Fact_Channel_Activity" msdata:parentkey="CustomerKey" msdata:childkey="CustomerKey" />
+          <msdata:Relationship name="FK_FactChannel_Date" msdata:parent="dbo_Dim_Date" msdata:child="dbo_Fact_Channel_Activity" msdata:parentkey="DateKey" msdata:childkey="EnrollDateKey" />
+          <msdata:Relationship name="FK_FactChannel_Channel" msdata:parent="dbo_Dim_Channel" msdata:child="dbo_Fact_Channel_Activity" msdata:parentkey="ChannelKey" msdata:childkey="ChannelKey" />
+          <msdata:Relationship name="FK_FactCampaign_Customer" msdata:parent="dbo_Dim_Customer" msdata:child="dbo_Fact_Campaign_Response" msdata:parentkey="CustomerKey" msdata:childkey="CustomerKey" />
+          <msdata:Relationship name="FK_FactCampaign_Date" msdata:parent="dbo_Dim_Date" msdata:child="dbo_Fact_Campaign_Response" msdata:parentkey="DateKey" msdata:childkey="EnrollDateKey" />
+          <msdata:Relationship name="FK_FactCampaign_Campaign" msdata:parent="dbo_Dim_Campaign" msdata:child="dbo_Fact_Campaign_Response" msdata:parentkey="CampaignKey" msdata:childkey="CampaignKey" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+    <DW_MarketingCampaign xmlns="" />
+  </Schema>
+</DataSourceView>

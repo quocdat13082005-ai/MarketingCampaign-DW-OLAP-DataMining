@@ -1,0 +1,118 @@
+<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="5276671f-46ca-4322-b872-acae9c13c097" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Channel</ID>
+  <Name>Dim Channel</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="d6ee5158-966a-4ada-b251-c9b442b2473a">
+    <DataSourceViewID>DW_MarketingCampaign</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="e663ce1f-b312-44c7-8f08-9b6ae4f8a58a">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="2a4141d5-796d-4372-88c8-9f7cfed20783">
+      <ID>Channel Key</ID>
+      <Name>Channel Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9f6ce029-b9d8-41ae-9f35-a05bc017ae0f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6666bc86-4c22-49a1-b733-5ab8ec95db4b">
+            <TableID>dbo_Dim_Channel</TableID>
+            <ColumnID>ChannelKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="946f9133-72d9-491a-9274-75c0e82e6900">
+          <AttributeID>Channel Code</AttributeID>
+          <Name>Channel Code</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="69455cbf-4714-43ea-b6ae-28690542bc69">
+          <AttributeID>Channel Name</AttributeID>
+          <Name>Channel Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="370c7d38-cc72-4036-84da-700005724159">
+          <AttributeID>Channel Type</AttributeID>
+          <Name>Channel Type</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1fbc5339-8597-4ffe-b598-b0c174c04977">
+      <ID>Channel Code</ID>
+      <Name>Channel Code</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b7394e1f-3459-4558-afbc-815268a92aca">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="81f65a29-5733-4393-be5b-74527f32c3d3">
+            <TableID>dbo_Dim_Channel</TableID>
+            <ColumnID>ChannelCode</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="88a0c12c-af93-449d-bf6e-7ed50c43d731">
+      <ID>Channel Name</ID>
+      <Name>Channel Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d63e81a5-286c-42bf-ac18-4434c0d6e6b8">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e4b81869-b1ea-4384-a913-e82f2a1ddb1f">
+            <TableID>dbo_Dim_Channel</TableID>
+            <ColumnID>ChannelName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6262059f-0027-466d-b2ea-bc2936beb7c2">
+      <ID>Channel Type</ID>
+      <Name>Channel Type</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a69b6973-2d0b-4a17-82f8-d4143deb8cc0">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c6a78efc-99b7-479b-b82b-35315a11fbfa">
+            <TableID>dbo_Dim_Channel</TableID>
+            <ColumnID>ChannelType</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="8f140947-accb-4251-9d13-5675cb98f6bf">
+      <ID>Channel Hierarchy</ID>
+      <Name>Channel Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="e8a6a61f-7e04-4894-ac23-9c0914555ff7">
+          <ID>Channel Type</ID>
+          <Name>Channel Type</Name>
+          <SourceAttributeID>Channel Type</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="58278af7-01db-48de-80e9-6ae43507adf6">
+          <ID>Channel Name</ID>
+          <Name>Channel Name</Name>
+          <SourceAttributeID>Channel Name</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

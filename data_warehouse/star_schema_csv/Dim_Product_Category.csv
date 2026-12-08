@@ -1,0 +1,7 @@
+ProductKey,CategoryCode,CategoryName,ProductGroup
+1,MntWines,Rượu vang (Wines),Đồ uống
+2,MntFruits,Trái cây (Fruits),Thực phẩm tươi sống
+3,MntMeatProducts,Thịt (Meat),Thực phẩm tươi sống
+4,MntFishProducts,Hải sản (Fish),Thực phẩm tươi sống
+5,MntSweetProducts,Đồ ngọt (Sweets),Bánh kẹo
+6,MntGoldProds,Sản phẩm cao cấp (Gold),Hàng cao cấp

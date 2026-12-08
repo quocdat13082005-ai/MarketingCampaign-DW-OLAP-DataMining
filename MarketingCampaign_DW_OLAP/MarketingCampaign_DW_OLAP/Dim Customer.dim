@@ -1,0 +1,298 @@
+<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="5b5f239d-f5f7-4510-89a0-2047328f6277" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Customer</ID>
+  <Name>Dim Customer</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="64899c68-d7d3-43f8-ab37-9be617cd5a7e">
+    <DataSourceViewID>DW_MarketingCampaign</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="ec5cb65c-691a-4c4b-ae09-29cf993fc348">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="e651465d-7631-4eac-a56e-122bb8b6df8b">
+      <ID>Customer Key</ID>
+      <Name>Customer Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="afae340c-e7a3-463e-8d99-f06f6c4c0c3b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1fca767a-75c6-4cdd-8d2b-69519d3cfeaa">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>CustomerKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="65a88181-3359-401a-817f-010dc00c84bb">
+          <AttributeID>Customer ID</AttributeID>
+          <Name>Customer ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="46219f1a-ebdf-4657-9f42-9d61c3740009">
+          <AttributeID>Age Group</AttributeID>
+          <Name>Age Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="55c6f7a2-f524-40fb-9850-a02cc379fa93">
+          <AttributeID>Education</AttributeID>
+          <Name>Education</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cb760614-6fa8-4405-954e-87ec1904ea3b">
+          <AttributeID>Education Group</AttributeID>
+          <Name>Education Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="611b767a-4dfa-416f-83cc-e169b5adaff7">
+          <AttributeID>Marital Status Raw</AttributeID>
+          <Name>Marital Status Raw</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9c5c4406-9d4d-4694-ac0d-3a943a6611f0">
+          <AttributeID>Marital Group</AttributeID>
+          <Name>Marital Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b709a994-7210-4dde-90a9-79f408f98945">
+          <AttributeID>Income Group</AttributeID>
+          <Name>Income Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a771a9f5-f833-4955-8197-04b684bbfd7a">
+          <AttributeID>Total Children</AttributeID>
+          <Name>Total Children</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="763bd8e3-902e-46fc-935d-cfb1dca01df6">
+          <AttributeID>Has Children</AttributeID>
+          <Name>Has Children</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e5dc7d3f-d4c2-4537-8115-9cfc7819851e">
+          <AttributeID>Recency Group</AttributeID>
+          <Name>Recency Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="78e370cd-4e98-4d09-a56b-90c34905ac6d">
+          <AttributeID>Complain</AttributeID>
+          <Name>Complain</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="cafe428d-337a-40f0-a26b-95ec9db4835c">
+      <ID>Customer ID</ID>
+      <Name>Customer ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d148f26d-7e1d-4359-953e-61a499b75dbf">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="643cf111-629b-4878-be0a-03d34e254e2b">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>CustomerID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a165e23a-d162-454c-9770-ff35ed8da37a">
+      <ID>Age Group</ID>
+      <Name>Age Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c3b5a1f2-21de-404e-a4ea-962bbd5e31e5">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5711d0b4-d67f-4428-8309-88a2e51c65dc">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>AgeGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8e094236-a5c9-4f6c-a74d-dc75ac2bdcca">
+      <ID>Education</ID>
+      <Name>Education</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a217bbbb-349f-4c10-bf66-f1af8fb1c352">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="10b8a5c9-788a-4b17-b852-8cd26e45efa3">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>Education</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fa4e8819-6e8d-4fea-a65a-39d3197ad994">
+      <ID>Education Group</ID>
+      <Name>Education Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2071e235-9633-4a38-9167-fb74fb4ed710">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a35e4820-19fa-4427-9b0d-32c6e44c352e">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>EducationGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8ac1beb9-0997-4656-998a-d465223973d1">
+      <ID>Marital Status Raw</ID>
+      <Name>Marital Status Raw</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e75751a9-43f8-44be-9606-36ae3c5c3170">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ccbefa41-a326-4419-9643-dc372330973d">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>MaritalStatusRaw</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b9ab5736-a878-48eb-bbd5-2374e00bc7b7">
+      <ID>Marital Group</ID>
+      <Name>Marital Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fbfbe00a-b58d-4480-b210-b9631bc8f99c">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a06c25cc-d519-4dcd-871f-b3271e69a7c9">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>MaritalGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c79e9ac6-5bdb-441e-8bab-7a1709fd5d8b">
+      <ID>Income Group</ID>
+      <Name>Income Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="acb40125-0c17-4e8e-bd6e-e194b7ecb6a8">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0cb1cd3e-20ba-42b2-b709-41ffae13f423">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>IncomeGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c6a5a6fc-dd84-48b7-b495-3910dc87bd1c">
+      <ID>Total Children</ID>
+      <Name>Total Children</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f7ec4365-9460-42de-8ccb-00fb310a361b">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="290f7e4f-aba1-4fe2-92f9-0dc46e8ed697">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>TotalChildren</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2b9f95de-e1d5-4622-ad2d-c07f761dce24">
+      <ID>Has Children</ID>
+      <Name>Has Children</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9ea0b77f-cc2b-4a24-96b3-62daa441b663">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6fbf5906-8f27-4a85-a83b-295caf8169a1">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>HasChildren</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ea7bb315-8bfd-46f9-990d-35b606a5e548">
+      <ID>Recency Group</ID>
+      <Name>Recency Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="dc9430ee-3d90-4799-93fc-077d284c4cb8">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d09ad258-6ea6-462d-9dd0-ecd0c5155616">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>RecencyGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="872cb47c-6493-4252-92cb-a85ec2b2c0de">
+      <ID>Complain</ID>
+      <Name>Complain</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="09639d28-381e-4a17-8a3e-f85207d7b91d">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="548df6ab-cdef-4910-8ac6-da72fac74db7">
+            <TableID>dbo_Dim_Customer</TableID>
+            <ColumnID>Complain</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="8f136c5b-013b-48e9-85c7-b59fe5ed1bd1">
+      <ID>Education Hierarchy</ID>
+      <Name>Education Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="f706cd76-1558-4282-a89d-5886ff2a90d2">
+          <ID>Education Group</ID>
+          <Name>Education Group</Name>
+          <SourceAttributeID>Education Group</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="6014cc07-bb43-46e1-8694-e6eff1da9ad8">
+          <ID>Education</ID>
+          <Name>Education</Name>
+          <SourceAttributeID>Education</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="a6685b75-7975-483e-a7df-f5bbeb1f65cb">
+      <ID>Marital Hierarchy</ID>
+      <Name>Marital Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="8e931ba0-1395-41eb-8dc3-31cba98998b3">
+          <ID>Marital Group</ID>
+          <Name>Marital Group</Name>
+          <SourceAttributeID>Marital Group</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="a3ffba21-73f7-4796-929a-eb61e973fff1">
+          <ID>Marital Status</ID>
+          <Name>Marital Status</Name>
+          <SourceAttributeID>Marital Status Raw</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

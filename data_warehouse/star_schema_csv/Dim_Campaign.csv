@@ -1,0 +1,7 @@
+CampaignKey,CampaignCode,CampaignName,CampaignOrder,CostPerContact,RevenuePerAccept
+1,AcceptedCmp1,Chiến dịch 1 (Cmp1),1,3.0,11.0
+2,AcceptedCmp2,Chiến dịch 2 (Cmp2),2,3.0,11.0
+3,AcceptedCmp3,Chiến dịch 3 (Cmp3),3,3.0,11.0
+4,AcceptedCmp4,Chiến dịch 4 (Cmp4),4,3.0,11.0
+5,AcceptedCmp5,Chiến dịch 5 (Cmp5),5,3.0,11.0
+6,Response,Chiến dịch gần nhất (Cmp6),6,3.0,11.0
